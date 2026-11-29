@@ -1,9 +1,8 @@
-# trackgas
 TrackGas helps you compare Chicago gas prices by ZIP code, find the cheapest reported station, and estimate your fill up cost. It also shows weekly Chicago price history and a next week forecast.
 # TrackGas
 
 **COMP 150 Final Project**  
-**Team:** [Your full name] and [Partner’s full name]
+**Team:** Carlos Santizo and Sharlene Manuel Cano
 
 **Live app:** [Open TrackGas](https://trackgas.onrender.com/)
 
@@ -62,3 +61,23 @@ you use the app. Keep your API key out of the repository.
 
 The hosted version runs on Render. Its dashboard calls our Python
 `/api/prices` endpoint when a user searches a ZIP code.
+
+
+## AI usage disclosure
+
+We used ChatGPT as a learning and coding aid while building TrackGas. It
+helped us understand how Python serves a website, how to choose and
+connect to the Google Places API, and how to use pandas to organize and
+sort station results in our Colab prototype. It also helped us draft and
+debug parts of the code and showed us how to turn the prototype into a
+hosted, installable web app. We learned how the pieces fit together by
+running the code, troubleshooting errors, and testing ZIP code searches
+in the live app.
+
+
+## Team Contributions 
+
+Carlos Santizo: I led the technical setup and deployment. I configured Google Places, tested ZIP-code searches in Colab, got TrackGas running on Windows, and deployed it through GitHub and Render. I also packaged it for the Microsoft Store and worked through the submission.
+
+Sharlene Manuel Cano
+I tested different Chicago ZIP codes and gallon amounts and checked that TrackGas showed the cheapest reported station and calculated the fill-up cost correctly, I prepared the slides explaining the problem and data sources, picked a ZIP code for the live demo, and rehearsed my part with Carlos, and I helped write the README and explained the difference between ZIP-level station prices and the Chicago-wide forecast.
