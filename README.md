@@ -89,3 +89,16 @@ I tested different Chicago ZIP codes and gallon amounts and checked that TrackGa
 - **Microsoft Store release (100 points).** TrackGas is published as an installable Windows app. Our instructor confirmed that the Microsoft Store qualifies for the app-store extra credit. [View TrackGas in the Microsoft Store](https://apps.microsoft.com/detail/9NL9THK1HB3W)
 
 **Total extra credit requested: 225 points.**
+
+## app screenshots:
+<img width="2560" height="1392" alt="Screenshot 2026-11-30 171522" src="https://github.com/user-attachments/assets/2a26a7b3-814a-4ae4-bc2a-bde0e905b8ba" />
+<img width="222" height="548" alt="Screenshot 2026-11-30 171605" src="https://github.com/user-attachments/assets/6c7bea0e-4ed4-433d-82a0-3231cfabdd15" />
+<img width="2560" height="1392" alt="Screenshot 2026-11-30 171541" src="https://github.com/user-attachments/assets/7546aae6-6d54-433a-81f2-0d0c53864c41" />
+
+
+
+## website screenshots:
+<img width="1920" height="1032" alt="Screenshot 2026-11-30 171736" src="https://github.com/user-attachments/assets/79cd43a1-7c11-4451-808d-dda16f8b17f0" />
+<img width="1920" height="1032" alt="Screenshot 2026-11-30 171757" src="https://github.com/user-attachments/assets/75acb528-4657-41a0-8dc2-863501cefd80" />
+<img width="1920" height="1032" alt="Screenshot 2026-11-30 171741" src="https://github.com/user-attachments/assets/1ea7c0d6-e478-4b63-8a0f-04fc5a537317" />
+
