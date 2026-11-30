@@ -84,11 +84,11 @@ I tested different Chicago ZIP codes and gallon amounts and checked that TrackGa
 
 ## Extra Credit
 
-- Live hosting (25 points): TrackGas is deployed on Render and can be accessed without signing in. Open TrackGas
+- Live hosting (25 points): TrackGas is deployed on Render and can be accessed without signing in. [Open TrackGas](https://trackgas.onrender.com/)
 
 - Live backend service (100 points): The dashboard calls our Python /api/prices endpoint on Render. It fetches reported station prices from Google Places, filters for regular unleaded in the selected ZIP code, and returns the results sorted by price.
 
-- Microsoft Store release (100 points): TrackGas is published as an installable Windows app. Our instructor confirmed that the Microsoft Store qualifies for the app-store extra credit. View Microsoft Store listing
+- Microsoft Store release (100 points): TrackGas is published as an installable Windows app. Our instructor confirmed that the Microsoft Store qualifies for the app-store extra credit.[View Microsoft Store listing](https://apps.microsoft.com/detail/9NL9THK1HB3W)
 
 - Professional GitHub repository (50 points): Our public repository includes the application source code, original notebook, dependency requirements, README, setup instructions, license, and application screenshots. 
 
