@@ -82,30 +82,30 @@ Carlos Santizo: I led the technical setup and deployment. I configured Google Pl
 Sharlene Manuel Cano
 I tested different Chicago ZIP codes and gallon amounts and checked that TrackGas showed the cheapest reported station and calculated the fill-up cost correctly, I prepared the slides explaining the problem and data sources, picked a ZIP code for the live demo, and rehearsed my part with Carlos, and I helped write the README and explained the difference between ZIP-level station prices and the Chicago-wide forecast.
 
-Extra Credit
+## Extra Credit
 
-Live hosting (25 points): TrackGas is deployed on Render and can be accessed without signing in. Open TrackGas
+- Live hosting (25 points): TrackGas is deployed on Render and can be accessed without signing in. Open TrackGas
 
-Live backend service (100 points): The dashboard calls our Python /api/prices endpoint on Render. It fetches reported station prices from Google Places, filters for regular unleaded in the selected ZIP code, and returns the results sorted by price.
+- Live backend service (100 points): The dashboard calls our Python /api/prices endpoint on Render. It fetches reported station prices from Google Places, filters for regular unleaded in the selected ZIP code, and returns the results sorted by price.
 
-Microsoft Store release (100 points): TrackGas is published as an installable Windows app. Our instructor confirmed that the Microsoft Store qualifies for the app-store extra credit. View Microsoft Store listing
+- Microsoft Store release (100 points): TrackGas is published as an installable Windows app. Our instructor confirmed that the Microsoft Store qualifies for the app-store extra credit. View Microsoft Store listing
 
-Professional GitHub repository (50 points): Our public repository includes the application source code, original notebook, dependency requirements, README, setup instructions, license, and application screenshots. View GitHub repository
+- Professional GitHub repository (50 points): Our public repository includes the application source code, original notebook, dependency requirements, README, setup instructions, license, and application screenshots. 
 
 Total extra credit requested: 275 points.
 
-Live Backend API Evidence
+## Live Backend API Evidence
 
-Live API endpoint: https://trackgas.onrender.com/api/prices?zip=60617
+- Live API endpoint: https://trackgas.onrender.com/api/prices?zip=60617
 
 The screenshots below demonstrate our hosted Python backend successfully processing a ZIP code request and returning structured gas station pricing data.
 
-Successful HTTP Request (200 OK)
+- Successful HTTP Request (200 OK)
 
 <img width="1071" height="167" alt="Screenshot 2026-11-30 173338" src="https://github.com/user-attachments/assets/537db8fd-3f40-43ca-81d0-3083c18f2714" />
 
 
-JSON Response with Gas Station Data
+- JSON Response with Gas Station Data
 
 <img width="1028" height="522" alt="Screenshot 2026-11-30 173349" src="https://github.com/user-attachments/assets/52db2d0b-7359-4d15-9230-d2ec19cdf05d" />
 
