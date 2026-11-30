@@ -90,6 +90,24 @@ I tested different Chicago ZIP codes and gallon amounts and checked that TrackGa
 
 **Total extra credit requested: 225 points.**
 
+Live Backend API Evidence
+
+Live API endpoint: https://trackgas.onrender.com/api/prices?zip=60617
+
+The screenshots below demonstrate our hosted Python backend successfully processing a ZIP code request and returning structured gas station pricing data.
+
+Successful HTTP Request (200 OK)
+
+<img width="1071" height="167" alt="Screenshot 2026-11-30 173338" src="https://github.com/user-attachments/assets/537db8fd-3f40-43ca-81d0-3083c18f2714" />
+
+
+JSON Response with Gas Station Data
+
+<img width="1028" height="522" alt="Screenshot 2026-11-30 173349" src="https://github.com/user-attachments/assets/52db2d0b-7359-4d15-9230-d2ec19cdf05d" />
+
+
+The API returns station names, addresses, gas prices, and reporting timestamps.
+
 ## app screenshots:
 <img width="2560" height="1392" alt="Screenshot 2026-11-30 171522" src="https://github.com/user-attachments/assets/2a26a7b3-814a-4ae4-bc2a-bde0e905b8ba" />
 <img width="222" height="548" alt="Screenshot 2026-11-30 171605" src="https://github.com/user-attachments/assets/6c7bea0e-4ed4-433d-82a0-3231cfabdd15" />
